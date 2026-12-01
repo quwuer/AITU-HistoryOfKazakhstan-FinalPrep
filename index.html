@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Clarity+City:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Quiz Kazakshtan History</title>
+</head>
+<style>
+  body{
+    margin: 0;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Noto-Sans', sans-serif;
+    flex-direction: column;
+    font-size: 1.5rem;
+  }
+  .topics-nav{
+    display: flex;
+    width: 80dvw;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+  }
+  .topic-nav{
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 10px 20px;
+    transition: all 0.07s ease;
+  }
+  .topic:hover{
+    cursor: pointer;
+    transform: scale(1.07);
+  }
+  .completed{
+    background-color: greenyellow;
+  }
+  a{
+    text-decoration: none;
+    color: black;
+  }
+  a:hover{
+    text-decoration: underline;
+  }
+</style>
+<body> 
+  <h1>History of Kazakshtan prep</h1>
+  <ul style="list-style-type: none" class="topics-nav">
+    <a href="questions.html?topic=Topic1"><li class='topic-nav'>Topic 1</li></a>
+    <a href="questions.html?topic=Topic2"><li class='topic-nav'>Topic 2</li></a>
+    <a href="questions.html?topic=Topic3"><li class='topic-nav'>Topic 3</li></a>
+  </ul>
+</body>
+
+<script type='module' defer>
+const res = await fetch('./questions.json');
+const questionBank = await res.json();
+
+const topics = Object.values(questionBank.reduce((acc, curr) =>{
+  if(!acc[curr.lessonId]){
+    acc[curr.lessonId] = curr.topic;
+  }
+  return acc
+}, {})) 
+
+const ul = document.querySelector('ul');
+const htmlForUl = topics.map((topic, i) => {
+  return `
+  <a href="questions.html?topic=${i+1}">
+    <li class='topic-nav'>${topic}</li>
+  </a>
+  `
+}).join('');
+ul.innerHTML = htmlForUl;
+</script>
+</html>

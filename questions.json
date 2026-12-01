@@ -1,0 +1,2644 @@
+[
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which of the following tools did not belong to the Lower Paleolithic technological tradition?",
+    "questionId": 1,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Hand axes",
+      "Scrapers",
+      "Bows",
+      "Points"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "During which Stone Age period did agriculture and animal domestication begin to develop significantly?",
+    "questionId": 2,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Paleolithic",
+      "Mesolithic",
+      "Neolithic",
+      "Eneolithic"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which technological innovation is considered one of the most important achievements of the Mesolithic period?",
+    "questionId": 3,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Axes",
+      "Hoes",
+      "Microliths",
+      "Grain grinders"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which feature best characterizes social organization during the Late Paleolithic period?",
+    "questionId": 4,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Matrilineal and clan-based social organization",
+      "Patriarchal state administration",
+      "Individual agricultural production",
+      "Permanent urban settlements"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which archaeological site in Kazakhstan is associated with the Neolithic period?",
+    "questionId": 5,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Semizbuga",
+      "Botai",
+      "Tamgaly",
+      "Kyzylsu"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What was the primary function of microliths during the Mesolithic period?",
+    "questionId": 6,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Hunting large mammals",
+      "Constructing permanent shelters",
+      "Collecting wild plants",
+      "Producing composite hunting tools for fishing and small-game hunting"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which Stone Age period is particularly characterized by the widespread use of polished stone tools?",
+    "questionId": 7,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Early Paleolithic",
+      "Middle Paleolithic",
+      "Late Paleolithic",
+      "Neolithic"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which type of dwelling was most characteristic of Mesolithic communities?",
+    "questionId": 8,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Permanent settlements built from stone",
+      "Temporary shelters made from wooden frames and animal hides",
+      "Multi-room brick houses",
+      "Fortified wooden settlements"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which archaeological discoveries provide evidence for the development of religious beliefs during the Late Paleolithic?",
+    "questionId": 9,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Agricultural tools and hoes",
+      "Animal skeletal remains",
+      "Personal ornaments, ritual objects, and decorative items",
+      "Stone knives and scrapers"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "During which Stone Age period did artistic development and ceramic production become widespread?",
+    "questionId": 10,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Paleolithic",
+      "Mesolithic",
+      "Neolithic",
+      "Eneolithic"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "During which prehistoric period did copper begin to be widely introduced into human economic and technological activities?",
+    "questionId": 11,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Paleolithic",
+      "Mesolithic",
+      "Neolithic",
+      "Eneolithic"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which archaeological culture represents the steppe Eneolithic tradition of Northern Kazakhstan?",
+    "questionId": 12,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Andronovo culture",
+      "Botai culture",
+      "Karasuk culture",
+      "Srubnaya culture"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "In which region of Kazakhstan was the use of copper tools and Eneolithic innovations most prominently represented?",
+    "questionId": 13,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Northern Kazakhstan",
+      "Southern Kazakhstan",
+      "Western Kazakhstan",
+      "Eastern Kazakhstan"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which archaeological sites are most closely associated with evidence of horse domestication during the Eneolithic period?",
+    "questionId": 14,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Botai, Krasny Yar, and Tersek",
+      "Andronovo, Arkaim, and Kent",
+      "Karatau, Tamgaly, and Kuljabasy",
+      "Milykuduk, Taldysay, and Jezkazgan"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What major social and economic transformation resulted from horse domestication during the Eneolithic period?",
+    "questionId": 15,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Expansion of irrigated agriculture",
+      "Increased mobility and development of pastoral nomadism",
+      "Transition to permanent urban settlements",
+      "Growth of fishing-based economies"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which archaeological culture is most closely associated with the Bronze Age in Kazakhstan?",
+    "questionId": 16,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Botai culture",
+      "Andronovo culture",
+      "Tripolye culture",
+      "Scythian culture"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which burial practice is considered characteristic of the Andronovo cultural tradition?",
+    "questionId": 17,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Cremation rituals in ceramic urns",
+      "Burial in stone-slab graves ('stone boxes')",
+      "Pit burials with wooden chambers",
+      "Monumental burial mounds with catacombs"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What was the principal economic activity of Andronovo tribes?",
+    "questionId": 18,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Intensive agriculture",
+      "Animal husbandry and pastoralism",
+      "River fishing economies",
+      "Hunting wild animals"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which technological development of the Bronze Age significantly improved horse use and transportation?",
+    "questionId": 19,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Chariot construction and horse harness technologies",
+      "Net production for horse capture",
+      "Advanced stone tool production",
+      "Irrigation canal construction"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which materials were primarily used in the construction of Bronze Age dwellings?",
+    "questionId": 20,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Fired bricks and concrete",
+      "Clay, stone, and wood",
+      "Adobe bricks and metal supports",
+      "Iron plates and stone blocks"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which Early Iron Age population is generally considered the ethnocultural successor of Bronze Age tribes in the territory of Kazakhstan?",
+    "questionId": 21,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Huns",
+      "Saka",
+      "Scythians",
+      "Usuns"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which artistic tradition became a distinctive feature of Saka material culture and decorative art?",
+    "questionId": 22,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Geometric style",
+      "Animal style",
+      "Abstract style",
+      "Floral style"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which ancient written source contains references relevant to the study of Saka beliefs and cultural traditions?",
+    "questionId": 23,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Vedas",
+      "Quran",
+      "Avesta",
+      "Bible"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What term did many ancient Greek authors commonly use when referring to Saka tribes?",
+    "questionId": 24,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Scythians",
+      "Tigraxauda",
+      "Haumavarga",
+      "Paradaraya"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which archaeological site is particularly significant for studying Saka elite culture because of the discovery of the 'Golden Man'?",
+    "questionId": 25,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Tamgaly petroglyphs",
+      "Besshatyr burial complex",
+      "Berel burial mounds",
+      "Issyk Mound"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What position did rulers occupy within the social and political structure of Saka society?",
+    "questionId": 26,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Military and political leaders",
+      "Religious specialists only",
+      "Skilled artisans and craftsmen",
+      "Agricultural community leaders"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What significance may Zoroastrian beliefs have had within Saka society?",
+    "questionId": 27,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "It functioned exclusively as an agricultural religion",
+      "It influenced concepts of power, ritual, and social values",
+      "It rejected all ritual practices and sacred spaces",
+      "It emerged as a state religion under the Sassanids"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which term was used in some Persian sources to describe Saka-related nomadic groups?",
+    "questionId": 28,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Arimaspi",
+      "Tura",
+      "Sarmatians",
+      "Achaemenids"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which Saka tribal groups are specifically mentioned in Persian inscriptions?",
+    "questionId": 29,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Scythians and Massagetae",
+      "Saka Paradaraya and Tigraxauda",
+      "Usuns and Kangly",
+      "Huns and Uyghurs"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What role did Saka groups play in the Greco-Persian Wars?",
+    "questionId": 30,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "They supported the Greek city-states",
+      "They remained politically neutral",
+      "They participated on the side of the Persian Empire",
+      "They opposed both military coalitions"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What title was used for the supreme ruler of the Hunnic confederation?",
+    "questionId": 31,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Chanyu (Chanyu)",
+      "Khan",
+      "King",
+      "Emperor"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which Roman historian provided one of the most important descriptions of the Huns during the 4th century CE?",
+    "questionId": 32,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Tacitus",
+      "Julius Caesar",
+      "Ammianus Marcellinus",
+      "Pliny the Elder"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which weapon formed the foundation of Hunnic military effectiveness?",
+    "questionId": 33,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Composite bows and arrows",
+      "Swords and spears",
+      "Axes and clubs",
+      "Daggers and maces"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which Hunnic ruler is credited with unifying scattered nomadic tribes and creating a powerful steppe confederation in Central Asia?",
+    "questionId": 34,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Attila",
+      "Modu (Modun) Chanyu",
+      "Laoshang Chanyu",
+      "Zhi Zhi Chanyu"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What was the principal economic activity of Hunnic society?",
+    "questionId": 35,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Irrigated agriculture",
+      "River fishing",
+      "Nomadic pastoralism",
+      "Urban craft production"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "In which century did the westward migration of Hunnic groups toward Europe begin?",
+    "questionId": 36,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "3rd century BCE",
+      "1st century BCE",
+      "4th century CE",
+      "5th century CE"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What was the defining characteristic of the polychrome style in Hunnic decorative art?",
+    "questionId": 37,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Extensive use of carved wood and stone",
+      "Use of colorful gemstones and multiple materials in ornamentation",
+      "Exclusive use of gold and silver surfaces",
+      "Preference for monochrome geometric patterns"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which natural elements held particular symbolic significance in Hunnic religious beliefs?",
+    "questionId": 38,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Trees and sacred stones",
+      "Seas and oceans",
+      "Sun and moon",
+      "Deserts and sand landscapes"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which Hunnic ruler established a fortified center in the Talas Valley?",
+    "questionId": 39,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Attila",
+      "Modu Chanyu",
+      "Laoshang Chanyu",
+      "Zhi Zhi Chanyu"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which peoples experienced displacement during the westward movement of the Huns into Europe?",
+    "questionId": 40,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Vandals and Alans",
+      "Goths and Celts",
+      "Slavs and Germanic peoples",
+      "Gauls and Etruscans"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "During which historical period did the Usun state exist?",
+    "questionId": 41,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "4th century BCE - 3rd century BCE",
+      "3rd century BCE - 4th century CE",
+      "2nd century CE - 5th century CE",
+      "1st century CE - 6th century CE"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which region served as the principal territory of the Usun state?",
+    "questionId": 42,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Zhetysu (Semirechye)",
+      "Turkestan region",
+      "Altai Mountains",
+      "Syr Darya basin"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which historical source provides important written information about the Usuns?",
+    "questionId": 43,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Vedas",
+      "Bible",
+      "Shiji by Sima Qian",
+      "Histories by Herodotus"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What title was used for the supreme ruler of the Usun state?",
+    "questionId": 44,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Khan",
+      "Chanyu",
+      "Kunbi",
+      "King"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which archaeological artifact is especially important for understanding the cultural and religious traditions of the Usuns?",
+    "questionId": 45,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Belt plaques",
+      "Kargaly Diadem",
+      "Golden mask",
+      "Silver bowl"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "In which modern region of Kazakhstan was the Kargaly Diadem discovered?",
+    "questionId": 46,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Turkestan Region",
+      "Almaty Region",
+      "Karaganda Region",
+      "Aktobe Region"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "What was the principal economic activity of the Kangly population?",
+    "questionId": 47,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "River fishing",
+      "Nomadic and semi-nomadic pastoralism",
+      "Long-distance trade",
+      "Mining and metallurgy"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which fortified settlement is associated with the Kangly state?",
+    "questionId": 48,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Kungut (Chiguchen)",
+      "Bityan",
+      "Otyrar",
+      "Saray"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "During which period did the Kangly establish influence over important Silk Road trade routes?",
+    "questionId": 49,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "3rd century BCE",
+      "2nd century BCE",
+      "1st century BCE",
+      "1st-4th centuries CE"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 1,
+    "topic": "Lesson 1",
+    "prompt": "Which religious traditions are considered characteristic of the Usuns and Kangly?",
+    "questionId": 50,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Animal worship only",
+      "Shamanism and ancestor worship",
+      "Monotheistic beliefs",
+      "Classical polytheism"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "In which year did the unified Turkic Khaganate formally divide into two independent political entities?",
+    "questionId": 1,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "550 CE",
+      "581 CE",
+      "603 CE",
+      "630 CE"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which Turkic ruler initiated diplomatic relations and a strategic alliance with the Byzantine Empire?",
+    "questionId": 2,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Muqan Qaghan",
+      "Tong Yabghu Qaghan",
+      "Bumin Qaghan",
+      "Istemi Yabghu"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which event is generally regarded as the beginning of the political fragmentation of the Turkic Khaganate?",
+    "questionId": 3,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "The death of Muqan Qaghan",
+      "The war against the Hephthalites",
+      "The Turgesh uprising",
+      "The death of Taspar Qaghan"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which Chinese dynasty exploited internal divisions within the Turkic Khaganate to expand its influence in Central Asia?",
+    "questionId": 4,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Tang",
+      "Sui",
+      "Han",
+      "Song"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Into which two political entities did the Turkic Khaganate divide in 603 CE?",
+    "questionId": 5,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Northern and Southern Turkic Khaganates",
+      "Eastern and Western Turkic Khaganates",
+      "Central and Eastern Turkic Khaganates",
+      "Western and Southern Turkic Khaganates"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "What was the capital of the Western Turkic Khaganate?",
+    "questionId": 6,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Isfijab",
+      "Tashkent",
+      "Samarkand",
+      "Suyab"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which Western Turkic ruler personally participated in Emperor Heraclius' campaign in Transcaucasia?",
+    "questionId": 7,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Shegui Qaghan",
+      "Tong Yabghu Qaghan",
+      "Ishbara Elterish Shir Qaghan",
+      "Uch-Elik Qaghan"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "What is the historical meaning of the term On Ok El?",
+    "questionId": 8,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "State of the Steppe",
+      "State of Ten Arrows",
+      "Golden Kingdom",
+      "Eastern Confederation"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Who succeeded Uch-Elik Qaghan as ruler of the Turgesh Khaganate?",
+    "questionId": 9,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Suluk Qaghan",
+      "Kapagan Qaghan",
+      "Sakal Qaghan",
+      "Baga Tarkhan"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "In which year did the Battle of Talas take place?",
+    "questionId": 10,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "705 CE",
+      "737 CE",
+      "751 CE",
+      "756 CE"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which empire captured Suyab in 748 CE?",
+    "questionId": 11,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Byzantine Empire",
+      "Arab Caliphate",
+      "Tang Empire",
+      "Sasanian Empire"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "In which year did the Karluks firmly establish political control over Zhetysu?",
+    "questionId": 12,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "746 CE",
+      "751 CE",
+      "756 CE",
+      "840 CE"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "What role did the Karluks play in the Battle of Talas?",
+    "questionId": 13,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "They supported the Tang army throughout the battle.",
+      "They changed sides and supported the Abbasid forces.",
+      "They remained neutral observers.",
+      "They withdrew before the battle concluded."
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which dynasty emerged from the Karluk ruling elite and established the first Islamic Turkic state in Central Asia?",
+    "questionId": 14,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Abbasids",
+      "Seljuks",
+      "Karakhanids",
+      "Samanids"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which event marked the rise of Kipchak dominance in the Eurasian steppe?",
+    "questionId": 15,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "The expulsion of the Oghuz from the Aral Sea region",
+      "The collapse of the Eastern Turkic Khaganate",
+      "The defeat of the Pechenegs in the Black Sea region",
+      "The alliance with King David IV of Georgia"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which literary work is considered part of the cultural heritage of the Kipchaks?",
+    "questionId": 16,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Codex Cumanicus",
+      "Divan-i Hikmet",
+      "Kutadgu Bilig",
+      "Shahnameh"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which river is generally regarded as the boundary between the eastern and western Kipchak confederations?",
+    "questionId": 17,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Syr Darya",
+      "Danube",
+      "Irtysh",
+      "Volga"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "In which year is the establishment of the Karakhanid dynasty conventionally dated?",
+    "questionId": 18,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "842 CE",
+      "942 CE",
+      "999 CE",
+      "1212 CE"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which major event occurred in 960 CE?",
+    "questionId": 19,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "The conquest of Transoxiana from the Samanids",
+      "The conversion of approximately 200,000 Turks to Islam",
+      "The division of the Karakhanid state into eastern and western parts",
+      "The Karakitay uprising"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which cities served as the principal political and cultural centers of the Karakhanid state?",
+    "questionId": 20,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Astana and Almaty",
+      "Balasagun and Kashgar",
+      "Bukhara and Samarkand",
+      "Isfijab and Shash"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which city became the most important commercial center of the 'city-steppe' system in medieval Kazakhstan?",
+    "questionId": 21,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Taraz",
+      "Samarkand",
+      "Merv",
+      "Bukhara"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which products did nomadic societies primarily supply to sedentary urban centers?",
+    "questionId": 22,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Metal tools and weapons",
+      "Livestock products (meat, dairy products, wool, and hides)",
+      "Grain crops",
+      "Silk textiles"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "What was the principal contribution of nomadic communities to the functioning of the Silk Road?",
+    "questionId": 23,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Establishing merchant corporations",
+      "Protecting trade routes across steppe territories",
+      "Constructing caravanserais and urban markets",
+      "Producing luxury export goods"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which work by Al-Farabi contains one of the earliest systematic classifications of scientific knowledge?",
+    "questionId": 24,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "The Canon of Medicine",
+      "Kitab Ihsa al-Ulum (The Classification of Sciences)",
+      "Diwan Lughat al-Turk",
+      "Kutadgu Bilig"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Which scholar made major contributions to astronomy, geography, mathematics, and mineralogy?",
+    "questionId": 25,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Ibn Sina",
+      "Ahmad Yugnaki",
+      "Al-Biruni",
+      "Mahmud al-Kashgari"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "What was the primary purpose of Kutadgu Bilig by Yusuf Balasaguni?",
+    "questionId": 26,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "To serve as a guide to Islamic rituals",
+      "To provide a political and ethical manual for rulers and officials",
+      "To document Turkic dialects and vocabulary",
+      "To summarize medical knowledge of the medieval world"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "Who authored Diwan Lughat al-Turk?",
+    "questionId": 27,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Khoja Ahmed Yasawi",
+      "Mahmud al-Kashgari",
+      "Al-Farabi",
+      "Yusuf Balasaguni"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 2,
+    "topic": "Lesson 2 and Turkic era",
+    "prompt": "What is the central theme of the hikmets of Khoja Ahmed Yasawi?",
+    "questionId": 28,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Scientific inquiry and rational investigation",
+      "Social reform and political authority",
+      "Spiritual purification, humility, and devotion to God",
+      "Administrative principles of state governance"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 3,
+    "topic": "Lesson 3 and Golden Horde & Kazakh Khanate",
+    "prompt": "Under which ruler did the Ulug Ulus (Golden Horde) become effectively independent from the Mongol Empire?",
+    "questionId": 1,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Batu Khan",
+      "Berke Khan",
+      "Uzbek Khan",
+      "Janibek Khan",
+      "Mengu-Timur Khan"
+    ],
+    "correctAns": 4
+  },
+  {
+    "lessonId": 3,
+    "topic": "Lesson 3 and Golden Horde & Kazakh Khanate",
+    "prompt": "During which period did information about the Kazakh Khanate begin to appear in Western European sources?",
+    "questionId": 2,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Mid-15th century",
+      "Early 16th century",
+      "Late 16th century",
+      "Early 17th century"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 3,
+    "topic": "Lesson 3 and Golden Horde & Kazakh Khanate",
+    "prompt": "During which rulers did the Ulug Ulus (Golden Horde) reach its greatest political and economic prosperity? (Select TWO answers.)",
+    "questionId": 3,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Urus Khan",
+      "Mamai and Tokhtamysh",
+      "Uzbek Khan",
+      "Uzbek Khan and Mamai",
+      "Uzbek Khan and Janibek Khan"
+    ],
+    "correctAns": [
+      2,
+      4
+    ]
+  },
+  {
+    "lessonId": 3,
+    "topic": "Lesson 3 and Golden Horde & Kazakh Khanate",
+    "prompt": "Which factors accelerated the decline of the Golden Horde? (Select TWO answers.)",
+    "questionId": 4,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Defeat in the Battle of Kulikovo (1380)",
+      "Timur's campaigns against the Golden Horde (1391-1395)",
+      "Strategic alliance with Lithuania",
+      "Strengthening of Moghulistan"
+    ],
+    "correctAns": [
+      0
+    ]
+  },
+  {
+    "lessonId": 3,
+    "topic": "Lesson 3 and Golden Horde & Kazakh Khanate",
+    "prompt": "Which achievements are associated with the reign of Haq-Nazar Khan? (Select THREE answers.)",
+    "questionId": 5,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Joint campaigns of the Kazakhs and Kyrgyz against the Moghul rulers of Moghulistan",
+      "Campaigns against the Nogais aimed at recovering western territories",
+      "Establishment of a 'sworn alliance' with Abdallah II",
+      "Development of diplomatic relations with Lithuania",
+      "Deterioration of relations with Russia"
+    ],
+    "correctAns": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "lessonId": 3,
+    "topic": "Lesson 3 and Golden Horde & Kazakh Khanate",
+    "prompt": "Which developments are associated with the reign of Tauekel Khan? (Select TWO answers.)",
+    "questionId": 6,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Breaking the alliance with Abdallah II and capturing Turkestan, Tashkent, Ferghana, and Samarkand",
+      "Intensification of diplomatic relations with Russia",
+      "The successful conquest and long-term control of Bukhara",
+      "Establishment of direct trade agreements with major European cities"
+    ],
+    "correctAns": [
+      0,
+      1
+    ]
+  },
+  {
+    "lessonId": 3,
+    "topic": "Lesson 3 and Golden Horde & Kazakh Khanate",
+    "prompt": "Which statements accurately describe the reign of Yesim Khan? (Select TWO answers.)",
+    "questionId": 7,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Conclusion of a peace agreement with the Bukhara Khanate",
+      "Introduction of legal reforms known as Yesim Khan's Old Path (Esim Khannyn Eski Zholy)",
+      "Formation of a political alliance with Poland",
+      "He died in Tashkent"
+    ],
+    "correctAns": [
+      0,
+      1
+    ]
+  },
+  {
+    "lessonId": 3,
+    "topic": "Lesson 3 and Golden Horde & Kazakh Khanate",
+    "prompt": "Which developments are associated with the reign of Tauke Khan? (Select TWO answers.)",
+    "questionId": 8,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Sending diplomatic missions to Russia in search of military support against the Dzungars",
+      "Compilation of the legal code known as Zheti Zhargy",
+      "Limiting the influence of the biys",
+      "Terminating diplomatic relations with the Nogai Horde"
+    ],
+    "correctAns": [
+      0,
+      1
+    ]
+  },
+  {
+    "lessonId": 3,
+    "topic": "Lesson 3 and Golden Horde & Kazakh Khanate",
+    "prompt": "Which Kazakh ruler commanded the Kazakh forces during the Battle of Orbulak (1643)?",
+    "questionId": 9,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Jangir Khan",
+      "Yesim Khan",
+      "Tauke Khan",
+      "Kasym Khan"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 3,
+    "topic": "Lesson 3 and Golden Horde & Kazakh Khanate",
+    "prompt": "Match the legal codes with their correct historical periods. (Select THREE answers.)",
+    "questionId": 10,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Kasym Khan's Qasqa Zholy - first half of the 16th century",
+      "Kasym Khan's Qasqa Zholy - second half of the 17th century",
+      "Yesim Khan's Eski Zholy - first half of the 17th century",
+      "Zheti Zhargy - end of the 18th century",
+      "Zheti Zhargy - late 17th and early 18th centuries"
+    ],
+    "correctAns": [
+      0,
+      2,
+      4
+    ]
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "Which factor most directly contributed to the large-scale Dzungar invasion of Kazakh territories in 1723?",
+    "questionId": 1,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Military pressure from the Qing Empire",
+      "Deterioration of pasture quality in Dzungaria",
+      "The conclusion of a peace agreement between the Dzungars and Qing China",
+      "Political fragmentation among the Dzungar elite"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "Which factor weakened the Kazakh Khanate's ability to resist the Dzungar invasions during the early eighteenth century?",
+    "questionId": 2,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Continuous raids by the Nogai Horde",
+      "Lack of military preparedness and political unity among the Kazakh zhuzes",
+      "Ongoing warfare with Muhammad Shaybani",
+      "A severe economic depression across Central Asia"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "According to the Japanese historian Noda Jin, what was the primary objective of Abylai Khan's mission to the Qing Emperor in 1757?",
+    "questionId": 3,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "To obtain military assistance against the Dzungars",
+      "To secure access to former Dzungar pastures",
+      "To gain protection against Russian expansion",
+      "To establish an anti-Iranian alliance against Nadir Shah"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "Which two districts (okrugs) were the first established under the 'Statute on the Siberian Kirgiz' (1822)? (Select TWO.)",
+    "questionId": 4,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Karkaraly",
+      "Ayaguz",
+      "Kokshetau",
+      "Akmola",
+      "Ush-Bulak"
+    ],
+    "correctAns": [
+      0,
+      2
+    ]
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "Which administrative systems were introduced in the Kazakh Steppe through the Russian imperial reforms of the nineteenth century? (Select TWO answers.)",
+    "questionId": 5,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "The Siberian Kirgiz administration divided into okrugs, volosts, and auls",
+      "Administration based only on okrugs and volosts",
+      "Governor-Generalships divided into oblasts, uezds, volosts, and auls",
+      "Governor-Generalships divided only into uezds, volosts, and auls"
+    ],
+    "correctAns": [
+      0,
+      2
+    ]
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "What were the principal objectives of the 'Statute on the Siberian Kirgiz' (1822)? (Select TWO answers.)",
+    "questionId": 6,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "To facilitate peasant resettlement from the Russian Empire",
+      "To divide the territories of the Middle and Junior Zhuzes",
+      "To establish a district administration headed by Senior Sultans",
+      "To reorganize the territory of the Middle Zhuz into okrugs, volosts, and auls"
+    ],
+    "correctAns": [
+      2,
+      3
+    ]
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "What were the primary objectives of the administrative reforms introduced in Kazakhstan during the second half of the nineteenth century? (Select TWO answers.)",
+    "questionId": 7,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "To strengthen Russian colonial control and integrate Kazakhstan into the empire",
+      "To expand the exploitation of mineral resources",
+      "To reduce the influence of Islamic institutions",
+      "To divide the territories of the Middle and Senior Zhuzes"
+    ],
+    "correctAns": [
+      0,
+      1
+    ]
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "Which documents formed the legal basis of the administrative reforms of 1867-1868? (Select TWO answers.)",
+    "questionId": 8,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "'Regulations on the Administration of the Semirechye and Syr Darya Regions' (11 July 1867)",
+      "'Temporary Regulations on the Administration of the Steppe Regions of the Orenburg and West Siberian Governor-Generalships' (21 October 1868)",
+      "Law on the Voluntary Resettlement of Rural Residents and Townspeople (1889)",
+      "Amendments to Laws on Voluntary Resettlement to the Steppe Governorates (1889)"
+    ],
+    "correctAns": [
+      0,
+      1
+    ]
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "Following the reforms of 1867-1868, which administrative positions could representatives of the Kazakh population occupy?",
+    "questionId": 9,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "District Chief (uezd nachalnik)",
+      "Military Governor",
+      "Village Elder (aul starshyna)",
+      "Volost Ruler (volostnoy upravitel)"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "What were the objectives of the Shcherbina Expedition (1896-1903)? (Select TWO answers.)",
+    "questionId": 10,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "To identify land suitable for settlement by Russian migrants",
+      "To conduct a general population census",
+      "To investigate traditional Kazakh land use and pastoral practices",
+      "To study the cultural traditions of the Kazakh population"
+    ],
+    "correctAns": [
+      0,
+      2
+    ]
+  },
+  {
+    "lessonId": 4,
+    "topic": "Lesson 4 and Russian colonization",
+    "prompt": "Which developments best characterize the colonial policy of the Russian Empire in Kazakhstan? (Select TWO answers.)",
+    "questionId": 11,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "The gradual dismantling of traditional Kazakh political institutions",
+      "The transfer of Kazakh pasturelands to Russian settlers",
+      "The signing of a trade agreement with Qing China",
+      "The incorporation of the Ili Sultanate into the empire"
+    ],
+    "correctAns": [
+      0,
+      1
+    ]
+  },
+  {
+    "lessonId": 5,
+    "topic": "Lesson 5 and National liberation struggle",
+    "prompt": "ARRANGE THE FOLLOWING NATIONAL LIBERATION MOVEMENTS IN CHRONOLOGICAL ORDER, FROM EARLIEST TO LATEST.",
+    "questionId": 1,
+    "isSolved": false,
+    "type": "change order",
+    "options": [
+      "Isatai Taimanuly",
+      "Zhankhoja Nurmukhameduly",
+      "Kenesary Kasymuly",
+      "Amangeldy Imanuly",
+      "Syrym Datuly"
+    ],
+    "correctAns": [
+      4,
+      0,
+      2,
+      1,
+      3
+    ]
+  },
+  {
+    "lessonId": 5,
+    "topic": "Lesson 5 and National liberation struggle",
+    "prompt": "WHICH OBJECTIVES WERE COMMON TO MOST KAZAKH NATIONAL LIBERATION MOVEMENTS DURING THE COLONIAL PERIOD? (SELECT TWO ANSWERS.)",
+    "questionId": 2,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Restoration and preservation of Kazakh statehood",
+      "Limitation of the authority of Zhangir Khan",
+      "Improvement of the socio-economic position of the sharua",
+      "Recovery of traditional Kazakh lands lost to colonial expansion",
+      "Limitation of the authority of Nuraly Khan"
+    ],
+    "correctAns": [
+      0,
+      3
+    ]
+  },
+  {
+    "lessonId": 5,
+    "topic": "Lesson 5 and National liberation struggle",
+    "prompt": "WHICH CHARACTERISTICS DISTINGUISH THE NATIONAL LIBERATION MOVEMENT LED BY KENESARY KASYMULY? (SELECT THREE ANSWERS.)",
+    "questionId": 3,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "It lasted approximately ten years (1837-1847)",
+      "It involved most regions of Kazakhstan",
+      "The principal participants were sharua communities",
+      "It remained a local and regional movement",
+      "One of its goals was the restoration of the Kazakh Khanate"
+    ],
+    "correctAns": [
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "lessonId": 5,
+    "topic": "Lesson 5 and National liberation struggle",
+    "prompt": "IN WHICH REGION DID THE UPRISING OF ISATAI TAIMANULY AND MAKHAMBET UTEMISULY (1836-1838) TAKE PLACE? (SELECT THREE ANSWERS.)",
+    "questionId": 4,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Between the Volga and Ural rivers",
+      "Within the territory of the Bukey (Inner) Horde",
+      "In the Northern Caspian region",
+      "Within the territory of the Senior Zhuz",
+      "Between the Amu Darya and Syr Darya rivers"
+    ],
+    "correctAns": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "lessonId": 5,
+    "topic": "Lesson 5 and National liberation struggle",
+    "prompt": "WHAT WERE THE MAJOR OUTCOMES OF THE UPRISING LED BY SYRYM DATULY? (SELECT THREE ANSWERS.)",
+    "questionId": 5,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Kazakhs gained the right to cross to the right bank of the Ural River",
+      "All confiscated Kazakh lands were returned",
+      "Khanal authority was strengthened and restored",
+      "Permission was granted for nomadic migration between the Ural and Volga rivers",
+      "The uprising provided valuable experience for future anti-colonial movements"
+    ],
+    "correctAns": [
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "lessonId": 5,
+    "topic": "Lesson 5 and National liberation struggle",
+    "prompt": "WHO AUTHORED THE INFLUENTIAL MONOGRAPH KAZAKHSTAN IN THE 20-40S OF THE 19TH CENTURY?",
+    "questionId": 6,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Manash Kozybayev",
+      "Ermukhan Bekmakhanov",
+      "Alkey Margulan",
+      "Shokan Valikhanov",
+      "Zhambyl Kasymbayev"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 5,
+    "topic": "Lesson 5 and National liberation struggle",
+    "prompt": "WHICH DESCRIPTIONS HAVE BEEN USED BY HISTORIANS AND CONTEMPORARIES TO CHARACTERIZE KENESARY KASYMULY? (SELECT THREE ANSWERS.)",
+    "questionId": 7,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "'The First Nationalist'",
+      "'The Mithridates of the Kazakh Steppe'",
+      "'The Rebel Sultan'",
+      "'The Invisible One'",
+      "'The Cheerful One'"
+    ],
+    "correctAns": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "lessonId": 5,
+    "topic": "Lesson 5 and National liberation struggle",
+    "prompt": "WHICH SCHOLARS HAVE MADE SIGNIFICANT CONTRIBUTIONS TO THE STUDY OF THE ALASH MOVEMENT? (SELECT THREE ANSWERS.)",
+    "questionId": 8,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Ermukhan Bekmakhanov",
+      "Mambet Koigeldiev",
+      "Tursyn Zhurtbay",
+      "Alkey Margulan",
+      "Viktor Kozodoy"
+    ],
+    "correctAns": [
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "lessonId": 5,
+    "topic": "Lesson 5 and National liberation struggle",
+    "prompt": "WHICH STAGES ARE COMMONLY IDENTIFIED IN THE DEVELOPMENT OF THE KAZAKH NATIONAL LIBERATION STRUGGLE AGAINST COLONIALISM FROM THE LATE EIGHTEENTH TO THE EARLY TWENTIETH CENTURIES? (SELECT FOUR ANSWERS.)",
+    "questionId": 9,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Fourth stage",
+      "Third stage",
+      "Fifth stage",
+      "Sixth stage",
+      "Seventh stage"
+    ],
+    "correctAns": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "lessonId": 5,
+    "topic": "Lesson 5 and National liberation struggle",
+    "prompt": "WHICH METHODS WERE EMPLOYED BY THE KAZAKH INTELLIGENTSIA IN THEIR STRUGGLE AGAINST THE COLONIAL POLICIES OF THE RUSSIAN EMPIRE? (SELECT THREE ANSWERS.)",
+    "questionId": 10,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Submitting petitions and appeals to government authorities",
+      "Organizing armed uprisings",
+      "Participating in the State Duma and representative institutions",
+      "Publishing newspapers, journals, and political writings",
+      "Concluding commercial agreements with imperial authorities"
+    ],
+    "correctAns": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "Which rights and freedoms of the Kazakh population were most significantly restricted under Russian colonial rule?",
+    "questionId": 1,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Political participation, representation, and electoral rights",
+      "Access to education and public services",
+      "Land ownership and traditional land use rights",
+      "All of the above"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "What was the most significant economic consequence of the Russian resettlement policy for the Kazakh population?",
+    "questionId": 2,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Expansion of cultivated agricultural land under Kazakh control",
+      "Reduction of traditional grazing lands and landholdings",
+      "Increased agricultural productivity among nomadic communities",
+      "Improvement of economic conditions in rural areas"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "Which measure was a central component of Stolypin's agrarian policy in Kazakhstan?",
+    "questionId": 3,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Organized resettlement of peasants from European Russia",
+      "Construction of a nationwide railway network",
+      "Establishment of state-owned collective farms",
+      "Introduction of higher land taxes on settlers"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "What was the primary objective of the Alash movement?",
+    "questionId": 4,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Achieving national autonomy and protecting the land rights of the Kazakh people",
+      "Promoting rapid industrialization throughout Kazakhstan",
+      "Supporting the imperial resettlement policy",
+      "Establishing a centralized monarchical government"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "Which factors contributed to the outbreak of the National Liberation Uprising of 1916?",
+    "questionId": 5,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Forced mobilization of the indigenous population for rear labor during World War I",
+      "Colonial restrictions on political and civil rights",
+      "Land shortages resulting from the resettlement policy",
+      "All of the above"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "How did the February Revolution of 1917 influence political life in Kazakhstan?",
+    "questionId": 6,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "It expanded opportunities for political participation and encouraged the formation of national organizations.",
+      "It led to a decline in political activism among the Kazakh population.",
+      "It strengthened colonial restrictions and political repression.",
+      "It eliminated opportunities for participation in public affairs."
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "What was the principal goal of the Alash Party Program?",
+    "questionId": 7,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Establishing national-territorial autonomy within a democratic federal state",
+      "Accelerating industrial development through state planning",
+      "Supporting the continuation of Russian resettlement policies",
+      "Restoring an absolute monarchy in Kazakhstan"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "How did participants in the 1916 uprising organize resistance to colonial authorities?",
+    "questionId": 8,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "By forming armed detachments and attacking colonial administrative institutions",
+      "By relying exclusively on negotiations with the Tsarist administration",
+      "By establishing diplomatic relations with foreign governments",
+      "By creating political parties and contesting elections"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "What was one of the most important consequences of the October Revolution for Kazakhstan?",
+    "questionId": 9,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "The establishment of Soviet power and the gradual suppression of the national intelligentsia",
+      "Immediate economic prosperity and social equality",
+      "International recognition of the Alash Autonomy",
+      "Restoration of traditional political institutions"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "In what ways did the Alash and Kokand (Turkestan) autonomies differ?",
+    "questionId": 10,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Their approaches to cultural and educational development",
+      "Their methods of achieving political autonomy",
+      "Their political structures and organizational principles",
+      "All of the above"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "Which policy of the Russian Empire contributed most directly to the emergence of the Alash movement?",
+    "questionId": 11,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Expansion of the resettlement policy and loss of Kazakh lands",
+      "Introduction of universal primary education",
+      "Promotion of local self-government without restrictions",
+      "Recognition of Kazakh political autonomy"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 6,
+    "topic": "Lesson 6 and Alash movement",
+    "prompt": "Why did many Alash leaders oppose participation in the armed uprising of 1916?",
+    "questionId": 12,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "They believed armed resistance would lead to severe losses and weaken future political opportunities.",
+      "They fully supported the Tsarist government's labor mobilization decree.",
+      "They sought the immediate incorporation of Kazakhstan into Russia.",
+      "They opposed all forms of political activism."
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "Arrange the capitals of Kazakhstan in chronological order according to the periods in which they served as the capital.",
+    "questionId": 1,
+    "isSolved": false,
+    "type": "change order",
+    "options": [
+      "Kyzylorda",
+      "Astana",
+      "Almaty",
+      "Nur-Sultan",
+      "Orenburg"
+    ],
+    "correctAns": [
+      4,
+      0,
+      2,
+      1,
+      3
+    ]
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "Which characteristics were associated with the New Economic Policy (NEP)? (Select THREE answers.)",
+    "questionId": 2,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Permission to lease land",
+      "Introduction of the tax in kind (prodnalog)",
+      "Equal distribution of property and income",
+      "Restoration of limited free trade",
+      "Nationalization of small private enterprises"
+    ],
+    "correctAns": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "Which policies formed the core components of Stalin's strategy for building socialism in the USSR? (Select THREE answers.)",
+    "questionId": 3,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Cultural Revolution",
+      "Industrialization",
+      "New Economic Policy",
+      "Construction of agricultural towns",
+      "Collectivization"
+    ],
+    "correctAns": [
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "Which features characterized Soviet industrialization in Kazakhstan? (Select THREE answers.)",
+    "questionId": 4,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Accelerated and centrally planned development",
+      "Emphasis on raw-material extraction industries",
+      "Expansion of railway infrastructure",
+      "Priority development of advanced mechanical engineering",
+      "Reliance primarily on freelance labor"
+    ],
+    "correctAns": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "Which characteristics were typical of collectivization in Kazakhstan? (Select THREE answers.)",
+    "questionId": 5,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Use of coercive and administrative methods",
+      "Significant modernization of agricultural technology from the outset",
+      "Promotion of private farm development",
+      "Rapid implementation within a short period",
+      "Limited consideration of the traditional nomadic way of life"
+    ],
+    "correctAns": [
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "What were the main directions of cultural transformation in Kazakhstan after the October Revolution? (Select TWO answers.)",
+    "questionId": 6,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Elimination of mass illiteracy",
+      "Promotion of socialist and proletarian culture",
+      "Expansion of private educational institutions",
+      "Development of elite education for privileged groups",
+      "Closure of universities and higher educational institutions"
+    ],
+    "correctAns": [
+      0,
+      1
+    ]
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "Which project became the largest construction initiative of the First Five-Year Plan in Kazakhstan?",
+    "questionId": 7,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Kazselmash",
+      "Karmet",
+      "Turkestan-Siberia Railway (Turksib)",
+      "Kazstroyugol",
+      "Ulba Hydroelectric Power Station"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "Why was the Turksib Railway strategically important for Soviet modernization in Kazakhstan?",
+    "questionId": 8,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "It connected Kazakhstan with European financial markets.",
+      "It facilitated industrial development and integration into the Soviet economy.",
+      "It was designed primarily for international tourism.",
+      "It connected Kazakhstan directly with Western Europe.",
+      "It replaced all traditional transport routes."
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "In which year did Kazakhstan become a Union Republic within the USSR?",
+    "questionId": 9,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "1918",
+      "1920",
+      "1936",
+      "1978",
+      "1991"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "Arrange the major Soviet modernization campaigns in chronological order.",
+    "questionId": 10,
+    "isSolved": false,
+    "type": "change order",
+    "options": [
+      "New Economic Policy (NEP)",
+      "Collectivization",
+      "Industrialization",
+      "Cultural Revolution",
+      "War Communism"
+    ],
+    "correctAns": [
+      4,
+      0,
+      2,
+      1,
+      3
+    ]
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "What was the principal objective of collectivization in Soviet Kazakhstan?",
+    "questionId": 11,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "To increase private agricultural production",
+      "To consolidate individual farms into collective agricultural enterprises",
+      "To restore traditional nomadic pastoralism",
+      "To encourage foreign investment in agriculture",
+      "To expand private land ownership"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 7,
+    "topic": "Lesson 7 and Soviet modernization",
+    "prompt": "Which consequence is most closely associated with collectivization in Kazakhstan?",
+    "questionId": 12,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Rapid growth of private entrepreneurship",
+      "The famine of 1931-1933 and large-scale population losses",
+      "The restoration of traditional governance structures",
+      "Expansion of democratic participation in rural communities",
+      "The elimination of industrial development"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 8,
+    "topic": "Lesson 8 and Post-war to Perestroika",
+    "prompt": "What were the principal challenges Kazakhstan faced during the transition from wartime mobilization to peaceful development after the Second World War?",
+    "questionId": 1,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Shortage of natural resources and energy supplies",
+      "Economic reconstruction, demobilization of military personnel, and adaptation of industry to peacetime production",
+      "Rapid decline in agricultural production caused by climate change",
+      "Excessive industrial growth and labor shortages"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 8,
+    "topic": "Lesson 8 and Post-war to Perestroika",
+    "prompt": "Which industrial enterprises illustrate Kazakhstan's contribution to Soviet industrial development during the post-war period?",
+    "questionId": 2,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Karaganda Metallurgical Plant",
+      "Pavlodar Aluminum Plant",
+      "Zhezkazgan Mining and Metallurgical Complex",
+      "All of the above"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 8,
+    "topic": "Lesson 8 and Post-war to Perestroika",
+    "prompt": "What was the primary objective of the Virgin Lands Campaign initiated in Kazakhstan in the 1950s?",
+    "questionId": 3,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Expansion of heavy industry and mining production",
+      "Increasing grain production and strengthening the USSR's food supply",
+      "Accelerating urbanization in rural regions",
+      "Reducing population density in agricultural areas"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 8,
+    "topic": "Lesson 8 and Post-war to Perestroika",
+    "prompt": "Which long-term environmental consequence is most closely associated with activities at the Semipalatinsk Nuclear Test Site?",
+    "questionId": 4,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Large-scale contamination of rivers and lakes by industrial waste",
+      "Accelerated desertification caused by overgrazing",
+      "Radiation contamination with serious health and environmental effects",
+      "Deforestation resulting from agricultural expansion"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 8,
+    "topic": "Lesson 8 and Post-war to Perestroika",
+    "prompt": "Which public movement emerged during the Perestroika period and advocated greater political sovereignty and democratic reforms for Kazakhstan?",
+    "questionId": 5,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Zhas Tulpar",
+      "Azat",
+      "Nevada-Semipalatinsk",
+      "Alash Orda"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 8,
+    "topic": "Lesson 8 and Post-war to Perestroika",
+    "prompt": "What was one of the most significant consequences of the Virgin Lands Campaign for Kazakhstan?",
+    "questionId": 6,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Growth of grain production accompanied by demographic and environmental changes",
+      "Restoration of traditional nomadic pastoralism",
+      "Reduction in migration to Kazakhstan",
+      "Elimination of soil degradation problems"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 8,
+    "topic": "Lesson 8 and Post-war to Perestroika",
+    "prompt": "Why did environmental problems become increasingly severe in Soviet Kazakhstan during the second half of the twentieth century?",
+    "questionId": 7,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Economic development prioritized production targets over environmental protection",
+      "Kazakhstan lacked scientific expertise in environmental management",
+      "Industrialization was limited to a few urban centers",
+      "Agricultural production was significantly reduced"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 8,
+    "topic": "Lesson 8 and Post-war to Perestroika",
+    "prompt": "What was the historical significance of the Nevada-Semipalatinsk movement?",
+    "questionId": 8,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "It promoted industrial development in eastern Kazakhstan.",
+      "It advocated for the closure of nuclear testing sites and raised public awareness of environmental issues.",
+      "It supported Soviet nuclear weapons programs.",
+      "It focused primarily on educational reform."
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "How did the delimitation and demarcation of Kazakhstan's state borders contribute to strengthening national security?",
+    "questionId": 1,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "By establishing customs checkpoints along all borders",
+      "By securing international recognition of Kazakhstan's territorial integrity and sovereignty",
+      "By expanding the size of the armed forces",
+      "By introducing a unified border tax system"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "What is the primary purpose of the Bolashak International Scholarship program?",
+    "questionId": 2,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Providing opportunities for talented citizens to receive education at leading international institutions",
+      "Expanding distance-learning programs in rural areas",
+      "Improving professional qualifications of school teachers only",
+      "Financing the construction of new educational institutions"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "What is the central objective of the concept of 'Adiletti Qazaqstan' (Just Kazakhstan)?",
+    "questionId": 3,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Accelerating economic growth through industrial expansion",
+      "Building a fair, accountable, and inclusive society based on the rule of law",
+      "Increasing foreign direct investment",
+      "Expanding transport and logistics infrastructure"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "Which policy has been most important in promoting the diversification of Kazakhstan's economy?",
+    "questionId": 4,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Exclusive expansion of the oil and gas sector",
+      "Support for small and medium-sized enterprises and non-resource industries",
+      "Establishment of state monopolies in strategic sectors",
+      "Increased dependence on raw-material exports"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "Which reform has most directly improved access to healthcare services in Kazakhstan?",
+    "questionId": 5,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Expansion of hospital infrastructure only",
+      "Introduction of the Mandatory Social Health Insurance system",
+      "Complete privatization of healthcare institutions",
+      "Reduction of public expenditure on healthcare"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "What is one of the key constitutional functions of Parliament in Kazakhstan?",
+    "questionId": 6,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Approval of the state budget and ratification of international treaties",
+      "Appointment of all judges at every level of the judiciary",
+      "Direct management of state-owned enterprises",
+      "Command of the Armed Forces"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "Which principles form the foundation of the 'Just Kazakhstan' concept?",
+    "questionId": 7,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Social justice, economic opportunity, and the rule of law",
+      "Economic growth as the sole priority",
+      "Legal reform without social transformation",
+      "Social welfare without political reform"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "What was the primary objective of judicial reforms in independent Kazakhstan?",
+    "questionId": 8,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Increasing the number of courts regardless of efficiency",
+      "Strengthening judicial independence, transparency, and public trust in the legal system",
+      "Expanding the jurisdiction of military courts",
+      "Reducing the number of civil and criminal cases considered by courts"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "Which reform contributed most directly to the development of democratic institutions in Kazakhstan?",
+    "questionId": 9,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Expansion of political pluralism and the multi-party system",
+      "Introduction of one-party governance",
+      "Restriction of media freedom and public participation",
+      "Abolition of electoral processes"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "Which measure was designed to attract foreign investment into Kazakhstan's economy?",
+    "questionId": 10,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Introduction of investment incentives, legal guarantees, and special economic zones",
+      "Nationalization of private enterprises",
+      "Creation of state monopolies in all sectors",
+      "Restrictions on foreign participation in the economy"
+    ],
+    "correctAns": 0
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "Why was international recognition of Kazakhstan's borders particularly important after independence?",
+    "questionId": 11,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "It allowed Kazakhstan to expand its territory.",
+      "It strengthened sovereignty, regional stability, and international cooperation.",
+      "It eliminated the need for diplomatic relations with neighboring states.",
+      "It replaced the need for national defense institutions."
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 9,
+    "topic": "Lesson 9 and Independence & reforms",
+    "prompt": "Which reform has had the greatest long-term impact on Kazakhstan's human capital development?",
+    "questionId": 12,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Privatization of state enterprises",
+      "The Bolashak Scholarship Program and educational modernization initiatives",
+      "Expansion of oil exports",
+      "Development of transport infrastructure"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "When was the First Congress of Leaders of World and Traditional Religions held in Astana?",
+    "questionId": 1,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "19-21 May 2002",
+      "6-9 July 2005",
+      "23-24 September 2003",
+      "1-3 December 2004",
+      "15-17 June 2006"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "How is the foreign policy of the Republic of Kazakhstan most commonly characterized?",
+    "questionId": 2,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Neutral, proactive, and consistent",
+      "Multi-vector, proactive, and pragmatic",
+      "Proactive, neutral, and isolationist",
+      "Regional, defensive, and neutral",
+      "Strategic, unilateral, and protectionist"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "When did Kazakhstan become a member of the United Nations?",
+    "questionId": 3,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "30 January 1992",
+      "2 February 1992",
+      "2 March 1992",
+      "Kazakhstan is not a member of the United Nations",
+      "2 March 1993"
+    ],
+    "correctAns": 2
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "In which year did Kazakhstan hold the Chairmanship of the Organization for Security and Co-operation in Europe?",
+    "questionId": 4,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "1992",
+      "2000",
+      "2002",
+      "2010",
+      "2017"
+    ],
+    "correctAns": 3
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "In which year did Kazakhstan join the OSCE?",
+    "questionId": 5,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "1991",
+      "1992",
+      "2002",
+      "2010",
+      "2017"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "Which international initiatives are closely associated with Kazakhstan's foreign policy? (Select THREE answers.)",
+    "questionId": 6,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Voluntary renunciation of the world's fourth-largest nuclear arsenal",
+      "Establishment of the Shanghai Cooperation Organisation (SCO)",
+      "Proposal to create the Conference on Interaction and Confidence-Building Measures in Asia (CICA)",
+      "Launch of the 'One Belt, One Road' Initiative",
+      "Promotion of Eurasian integration initiatives"
+    ],
+    "correctAns": [
+      0,
+      2,
+      4
+    ]
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "Which significant anniversaries were commemorated in Kazakhstan in 2021? (Select THREE answers.)",
+    "questionId": 7,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "30th anniversary of the Assembly of the People of Kazakhstan",
+      "26th anniversary of the Constitution of Kazakhstan",
+      "30th anniversary of Kazakhstan's Independence",
+      "30th anniversary of the closure of the Semipalatinsk Nuclear Test Site",
+      "30th anniversary of Toktar Aubakirov's space flight"
+    ],
+    "correctAns": [
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "Which initiatives of Nursultan Nazarbayev contributed to the formation of historical consciousness in Kazakhstan during the 1990s and early 2000s? (Select THREE answers.)",
+    "questionId": 8,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Declaration of the 'Year of National Unity and National History' (1998)",
+      "Adoption of the 'Concept for the Formation of Historical Consciousness in the Republic of Kazakhstan'",
+      "Establishment of the 'Sacred Kazakhstan' Research Centre",
+      "Implementation of the State Program 'Cultural Heritage' (Madeni Mura)",
+      "Promotion of critical approaches to historical myth-making"
+    ],
+    "correctAns": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "Which measures demonstrate Kazakhstan's commitment to nuclear disarmament and non-proliferation? (Select THREE answers.)",
+    "questionId": 9,
+    "isSolved": false,
+    "type": "multiple",
+    "options": [
+      "Reduction and elimination of inherited nuclear weapons infrastructure",
+      "Accession to the Treaty on the Non-Proliferation of Nuclear Weapons as a non-nuclear state",
+      "Presidential decree closing the Semipalatinsk Nuclear Test Site (1991)",
+      "Initiation of the UN International Day against Nuclear Tests (29 August)",
+      "Establishment of a Nuclear-Weapon-Free Zone in Central Asia"
+    ],
+    "correctAns": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "Which achievement best demonstrates Kazakhstan's growing influence in international affairs?",
+    "questionId": 10,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Participation exclusively in regional organizations",
+      "Chairmanship of the OSCE and active mediation in international dialogue initiatives",
+      "Withdrawal from multilateral diplomacy",
+      "Limiting diplomatic relations to neighboring countries",
+      "Refusal to participate in international peace initiatives"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "What is one of the principal objectives of Kazakhstan's Foreign Policy Concept for 2020-2030?",
+    "questionId": 11,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "Pursuing political isolation from global affairs",
+      "Strengthening national security while promoting sustainable economic development and international cooperation",
+      "Reducing participation in international organizations",
+      "Replacing multilateral diplomacy with bilateral agreements only",
+      "Limiting foreign investment in strategic sectors"
+    ],
+    "correctAns": 1
+  },
+  {
+    "lessonId": 10,
+    "topic": "Lesson 10 and Foreign policy",
+    "prompt": "Why is the concept of a multi-vector foreign policy considered important for Kazakhstan?",
+    "questionId": 12,
+    "isSolved": false,
+    "type": "single",
+    "options": [
+      "It allows Kazakhstan to maintain balanced relations with major global and regional powers while protecting national interests.",
+      "It prioritizes relations with only one strategic partner.",
+      "It minimizes Kazakhstan's participation in international organizations.",
+      "It focuses exclusively on economic diplomacy.",
+      "It limits cooperation with neighboring countries."
+    ],
+    "correctAns": 0
+  }
+]

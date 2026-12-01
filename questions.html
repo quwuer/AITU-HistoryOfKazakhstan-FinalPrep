@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Clarity+City:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Questions</title>
+</head>
+<style>
+  body{
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Noto-Sans', sans-serif;
+    font-size: 1.5rem;
+    flex-direction: column;
+  }
+  nav{
+    position: fixed;
+    right: 0;
+    height: 100%;
+    width: 20%;
+    background-color: aliceblue;
+    border: 2px solid black;
+    padding: 0 0 0 20px;
+  }
+  main{
+    display: flex;
+    flex-direction: column;
+    min-width: 40%;
+    max-width: 40%;
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 35px;
+    background-color: aliceblue;
+  }
+  button{
+    transition: 0.07s ease;
+    background-color: white;
+  }
+  button:hover{
+    cursor: pointer;
+    background-color: #f1f1f1;
+  }
+  
+  .main-question{
+    margin-top: 15px;
+    font-weight: 600;
+  }
+  .options{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    width: 100%;
+  }
+  .options button{
+    width: 100%;
+    text-align: left;
+    min-height: 50px;
+    border: 2px solid black;
+    border-radius: 10px;
+  }
+  .questions{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10dvh;
+
+  }
+  .question{
+    width: 35px;
+    height: 35px;
+    margin-right: 10px;
+    margin-top: 10px;
+  }
+  .questions button{
+    width: 100%;
+    height: 100%;
+    font-size: 1.2rem;
+    border: 1px solid black;
+    border-radius: 6px;
+  }
+  .questions .selected button{
+    border: 2px solid rgb(0, 0, 255);
+  }
+  a{
+    text-decoration: none;
+    color: black;
+  }
+  a:hover{
+    text-decoration: underline;
+  }
+  
+  .short-nav{
+    min-width: 40%; 
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+  .short-nav button{
+    width:30%;
+    border: 2px solid black;
+    border-radius: 10px;
+  }
+  .back{
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-weight: 700;
+    border: none;
+  }
+  .options .option button.incorrect,
+  .options .option button.incorrect:hover {
+    background-color: red;
+  }
+  .options .option button.correct,
+  .options .option button.correct:hover {
+    background-color: green;
+  }
+  .completed{
+    background-color: green;
+  }
+  
+</style>
+<body>
+  <div class="back">
+    <a href="index.html">Go To Topics</a>
+  </div>
+  <main>
+    <div class="main-question" style="margin-bottom: 0;">Question?</div>
+    <ul class="options" style="list-style-type: none; padding: 0;">
+      <li class="option"><button id="option-1">
+        Option 1
+      </button></li>
+      <li class="option"><button id="option-2">
+        Option 2
+      </button></li>
+      <li class="option"><button id="option-3">
+        Option 3
+      </button></li>
+      <li class="option"><button id="option-4">
+        Option 4
+      </button></li>
+      
+    </ul>
+  </main>
+  <div class="short-nav">
+    <button class="previous">Previous</button>
+    <button class="next">Next</button>
+  </div>
+
+  <nav>
+    <ul class="questions" style="list-style-type: none; padding: 0;">
+      <li class="question selected" id="1"><button>
+        1
+      </button></li>
+      <li class="question" id="2"><button>
+        2
+      </button></li>
+      <li class="question" id="3"><button>
+        3
+      </button></li>
+      <li class="question" id="4"><button>
+        4
+      </button></li>
+      <li class="question" id="5"><button>
+        5
+      </button></li>
+      <li class="question" id="6"><button>
+        6
+      </button></li>
+      <li class="question" id="7"><button>
+        7
+      </button></li>
+      <li class="question" id="8"><button>
+        8
+      </button></li>
+
+    </ul>
+  </nav>
+</body>
+
+<script type="module" defer>
+  //first we gotta find out which topic are we in
+  const param = new URLSearchParams(window.location.search);
+  const topic = param.get('topic');
+
+  const res = await fetch('./questions.json');
+  const data = await res.json();
+  const prepQuestions = data.filter(obj => obj.lessonId == topic);
+  console.log(prepQuestions);
+
+  const questionsContainer = document.querySelector('.questions');
+  const htmlForQuestionContainer = prepQuestions.map(obj => {
+    return `
+      <li class="question" id=${obj.questionId}><button>
+        ${obj.questionId}
+      </button></li>
+    `
+  }).join('')
+  questionsContainer.innerHTML = htmlForQuestionContainer;
+
+  const questions = document.querySelectorAll('.question');
+  let currQuestionIndex = 0;
+  //Load first question
+  changeQuestion(questions[0], 0);
+
+  function changeQuestion(question, i){
+      if(i === prepQuestions.length || i < 0){
+        return;
+      }
+
+      questions[currQuestionIndex].classList.remove('selected');
+      question.classList.add('selected');
+      currQuestionIndex = i; 
+
+      //This part changes the question box and ID
+      const questionID = question.id;
+      document.querySelector('.main-question').innerHTML = prepQuestions.find(object => object.questionId == questionID).prompt;
+
+      //This part changes the options
+      const currentOptions = prepQuestions[currQuestionIndex].options;
+      const optionsContainer = document.querySelector('.options');
+      
+      optionsContainer.innerHTML = '';
+      currentOptions.forEach((option, i) => {
+        const optionLi = document.createElement('li');
+        optionLi.classList = 'option';
+        const buttonLi = document.createElement('button');
+        buttonLi.id = `option-${i+1}`;
+        buttonLi.textContent = option;
+
+        optionLi.appendChild(buttonLi);
+        optionsContainer.appendChild(optionLi);
+      });
+
+      const options = document.querySelectorAll('.option');
+      options.forEach((option, i) => {
+        const correctAns = prepQuestions[currQuestionIndex].correctAns;
+        option.addEventListener('click', ()=> checkIfCorrect(option, i, correctAns));
+      })
+  }
+
+  function checkIfCorrect(option, optionIndex, correctAns){
+    if(optionIndex === correctAns){
+      option.firstElementChild.className = 'correct';
+      prepQuestions[currQuestionIndex].isSolved = true;
+      console.log(prepQuestions[currQuestionIndex]);
+    }else{
+      option.firstElementChild.className = 'incorrect';
+    }
+  }
+
+  questions.forEach((question, i) =>{
+    question.addEventListener('click', () => changeQuestion(question, i))
+  })
+
+  const nextBtn = document.querySelector('.next');
+  nextBtn.addEventListener('click', ()=>{
+    changeQuestion(questions[currQuestionIndex+1], currQuestionIndex+1);
+  })
+  const previousBtn = document.querySelector('.previous');
+  previousBtn.addEventListener('click', ()=>{
+    changeQuestion(questions[currQuestionIndex-1], currQuestionIndex-1);
+  })
+</script>
+</html>
