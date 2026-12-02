@@ -7,125 +7,251 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Clarity+City:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <title>Questions</title>
-</head>
-<style>
-  body{
-    margin: 0;
-    min-height: 100dvh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Noto-Sans', sans-serif;
-    font-size: 1.5rem;
-    flex-direction: column;
-  }
-  nav{
-    position: fixed;
-    right: 0;
-    height: 100%;
-    width: 20%;
-    background-color: aliceblue;
-    border: 2px solid black;
-    padding: 0 0 0 20px;
-  }
-  main{
-    display: flex;
-    flex-direction: column;
-    min-width: 40%;
-    max-width: 40%;
-    padding: 25px;
-    border: 2px solid black;
-    border-radius: 35px;
-    background-color: aliceblue;
-  }
-  button{
-    transition: 0.07s ease;
-    background-color: white;
-  }
-  button:hover{
-    cursor: pointer;
-    background-color: #f1f1f1;
-  }
-  
-  .main-question{
-    margin-top: 15px;
-    font-weight: 600;
-  }
-  .options{
-    display: flex;
-    gap: 10px;
-    flex-direction: column;
-    width: 100%;
-  }
-  .options button{
-    width: 100%;
-    text-align: left;
-    min-height: 50px;
-    border: 2px solid black;
-    border-radius: 10px;
-  }
-  .questions{
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: 10dvh;
+  <style>
+    :root{
+      --bg: #f3f6fb;
+      --card: #ffffff;
+      --ink: #1b2430;
+      --muted: #5b6676;
+      --line: #d5dce8;
+      --accent: #2f5bea;
+      --accent-soft: #e8eeff;
+      --good: #16a34a;
+      --bad: #dc2626;
+      --radius: 16px;
+      --nav-width: 280px;
+    }
 
-  }
-  .question{
-    width: 35px;
-    height: 35px;
-    margin-right: 10px;
-    margin-top: 10px;
-  }
-  .questions button{
-    width: 100%;
-    height: 100%;
-    font-size: 1.2rem;
-    border: 1px solid black;
-    border-radius: 6px;
-  }
-  .questions .selected button{
-    border: 2px solid rgb(0, 0, 255);
-  }
-  a{
-    text-decoration: none;
-    color: black;
-  }
-  a:hover{
-    text-decoration: underline;
-  }
-  
-  .short-nav{
-    min-width: 40%; 
-    height: 40px;
-    display: flex;
-    justify-content: space-between;
-    margin-top: 10px;
-  }
-  .short-nav button{
-    width:30%;
-    border: 2px solid black;
-    border-radius: 10px;
-  }
-  .back{
-    position: absolute;
-    left: 10px;
-    top: 10px;
-    font-weight: 700;
-    border: none;
-  }
-  .options .option button.incorrect,
-  .options .option button.incorrect:hover {
-    background-color: red;
-  }
-  .options .option button.correct,
-  .options .option button.correct:hover {
-    background-color: green;
-  }
-  .completed{
-    background-color: green;
-  }
-  
-</style>
+    *, *::before, *::after{ box-sizing: border-box; }
+
+    body{
+      margin: 0;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      font-family: 'Noto Sans', 'Inter', system-ui, sans-serif;
+      font-size: 1.1rem;
+      line-height: 1.5;
+      color: var(--ink);
+      background: var(--bg);
+      padding: 72px 20px 32px;
+      padding-right: calc(var(--nav-width) + 20px);
+    }
+
+    button{
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+      transition: background-color 0.12s ease, border-color 0.12s ease, transform 0.12s ease;
+      background-color: var(--card);
+    }
+    button:hover{
+      cursor: pointer;
+      background-color: #eef2f9;
+    }
+    button:focus-visible,
+    a:focus-visible{
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Main question card */
+    main{
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 720px;
+      min-width: 0;
+      padding: 28px;
+      background-color: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: 0 8px 30px rgba(27, 36, 48, 0.08);
+    }
+    .main-question{
+      margin-top: 0;
+      font-size: 1.3rem;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .options{
+      display: flex;
+      gap: 12px;
+      flex-direction: column;
+      width: 100%;
+      margin: 20px 0 0;
+    }
+    .options button{
+      width: 100%;
+      text-align: left;
+      min-height: 54px;
+      padding: 12px 16px;
+      font-size: 1rem;
+      border: 2px solid var(--line);
+      border-radius: 12px;
+    }
+    .options button:hover{
+      border-color: var(--accent);
+      background-color: var(--accent-soft);
+    }
+    .options .option button.incorrect,
+    .options .option button.incorrect:hover{
+      background-color: var(--bad);
+      border-color: var(--bad);
+      color: #fff;
+    }
+    .options .option button.correct,
+    .options .option button.correct:hover{
+      background-color: var(--good);
+      border-color: var(--good);
+      color: #fff;
+    }
+
+    /* Previous / Next */
+    .short-nav{
+      width: 100%;
+      max-width: 720px;
+      min-width: 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .short-nav button{
+      flex: 1;
+      max-width: 200px;
+      height: 46px;
+      font-weight: 600;
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+    }
+    .short-nav button:hover{
+      background-color: var(--ink);
+      color: #fff;
+    }
+
+    /* Question navigator */
+    nav{
+      position: fixed;
+      right: 0;
+      top: 0;
+      height: 100%;
+      width: var(--nav-width);
+      background-color: var(--card);
+      border-left: 1px solid var(--line);
+      padding: 24px;
+      overflow-y: auto;
+    }
+    .questions{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 56px 0 0;
+    }
+    .question{
+      width: 40px;
+      height: 40px;
+      margin: 0;
+    }
+    .questions button{
+      width: 100%;
+      height: 100%;
+      font-size: 1rem;
+      font-weight: 600;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .questions .selected button{
+      border: 2px solid var(--accent);
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+    .question button.solved{
+      background-color: var(--good);
+      border-color: var(--good);
+      color: #fff;
+    }
+
+    /* Drag-and-drop */
+    .option[draggable="true"] {
+      cursor: grab;
+    }
+
+    .option[draggable="true"]:active {
+      cursor: grabbing;
+    }
+
+    /* Answer feedback */
+    .answer-feedback {
+      list-style: none;
+      padding: 8px;
+    }
+
+    .option button.selected {
+      border: 2px solid var(--accent);
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Links / back button */
+    a{
+      text-decoration: none;
+      color: var(--ink);
+    }
+    a:hover{
+      text-decoration: underline;
+    }
+    .back{
+      position: absolute;
+      left: 16px;
+      top: 16px;
+      font-weight: 700;
+      font-size: 1rem;
+      border: none;
+      padding: 8px 14px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+    }
+    .back::before{
+      content: "← ";
+    }
+
+    /* Tablet */
+    @media (max-width: 900px){
+      :root{ --nav-width: 220px; }
+      .question{ width: 36px; height: 36px; }
+      nav{ padding: 20px 16px; }
+    }
+
+    /* Mobile: navigator moves below the quiz */
+    @media (max-width: 700px){
+      body{
+        justify-content: flex-start;
+        font-size: 1rem;
+        padding: 64px 14px 24px;
+      }
+      main{ padding: 20px; border-radius: 18px; }
+      .main-question{ font-size: 1.15rem; }
+      nav{
+        position: static;
+        width: 100%;
+        max-width: 720px;
+        height: auto;
+        margin-top: 20px;
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: visible;
+      }
+      .questions{ margin-top: 0; justify-content: center; }
+      .question{ width: 42px; height: 42px; }
+      .short-nav button{ max-width: none; }
+    }
+  </style>
+</head>
 <body>
   <div class="back">
     <a href="index.html">Go To Topics</a>
@@ -184,88 +310,551 @@
   </nav>
 </body>
 
-<script type="module" defer>
-  //first we gotta find out which topic are we in
-  const param = new URLSearchParams(window.location.search);
-  const topic = param.get('topic');
 
-  const res = await fetch('./questions.json');
-  const data = await res.json();
-  const prepQuestions = data.filter(obj => obj.lessonId == topic);
-  console.log(prepQuestions);
+<script type="module" defer>
+  // ==========================================
+  // 1. INITIALIZATION
+  // ==========================================
+
+  const params = new URLSearchParams(window.location.search);
+  const topic = params.get('topic');
 
   const questionsContainer = document.querySelector('.questions');
-  const htmlForQuestionContainer = prepQuestions.map(obj => {
-    return `
-      <li class="question" id=${obj.questionId}><button>
-        ${obj.questionId}
-      </button></li>
-    `
-  }).join('')
-  questionsContainer.innerHTML = htmlForQuestionContainer;
+  const questionTitle = document.querySelector('.main-question');
+  const optionsContainer = document.querySelector('.options');
 
-  const questions = document.querySelectorAll('.question');
+  const nextBtn = document.querySelector('.next');
+  const previousBtn = document.querySelector('.previous');
+
+  const STORAGE_KEY = `quiz-progress-${topic}`;
+
+  const response = await fetch('./questions.json');
+  const data = await response.json();
+
+  const prepQuestions = data.filter(
+    question => String(question.lessonId) === String(topic)
+  );
+
   let currQuestionIndex = 0;
-  //Load first question
-  changeQuestion(questions[0], 0);
 
-  function changeQuestion(question, i){
-      if(i === prepQuestions.length || i < 0){
-        return;
+
+  // ==========================================
+  // 2. LOAD AND SAVE PROGRESS
+  // ==========================================
+
+  function shuffleArray(array) {
+    const shuffled = [...array];
+
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+
+    return shuffled;
+  }
+
+  function loadProgress() {
+    let savedProgress = {};
+
+    try {
+      savedProgress = JSON.parse(
+        localStorage.getItem(STORAGE_KEY)
+      ) || {};
+    } catch {
+      savedProgress = {};
+    }
+
+    prepQuestions.forEach(question => {
+      const saved = savedProgress[question.questionId];
+
+      if (saved) {
+        question.isSolved = saved.isSolved ?? question.isSolved ?? false;
+        question.attemptedOptions = saved.attemptedOptions || [];
+        question.selectedOptions = saved.selectedOptions || [];
+        question.userOrder = saved.userOrder || [];
+        question.isIncorrect = saved.isIncorrect || false;
+      } else {
+        question.attemptedOptions = [];
+        question.selectedOptions = [];
+        question.userOrder = [];
+        question.isIncorrect = false;
       }
 
-      questions[currQuestionIndex].classList.remove('selected');
-      question.classList.add('selected');
-      currQuestionIndex = i; 
+      // Generate initial randomized order if necessary
+      if (
+        question.type === 'change order' &&
+        question.userOrder.length === 0
+      ) {
+        question.userOrder = shuffleArray(
+          question.options.map((option, index) => index)
+        );
+      }
+    });
+  }
 
-      //This part changes the question box and ID
-      const questionID = question.id;
-      document.querySelector('.main-question').innerHTML = prepQuestions.find(object => object.questionId == questionID).prompt;
+  function saveProgress() {
+    const progress = {};
 
-      //This part changes the options
-      const currentOptions = prepQuestions[currQuestionIndex].options;
-      const optionsContainer = document.querySelector('.options');
-      
-      optionsContainer.innerHTML = '';
-      currentOptions.forEach((option, i) => {
+    prepQuestions.forEach(question => {
+      progress[question.questionId] = {
+        isSolved: question.isSolved,
+        attemptedOptions: question.attemptedOptions,
+        selectedOptions: question.selectedOptions,
+        userOrder: question.userOrder,
+        isIncorrect: question.isIncorrect
+      };
+    });
+
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+  }
+
+  // Load saved progress before rendering
+  loadProgress();
+  saveProgress();
+
+
+  // ==========================================
+  // 3. RENDER TASK LIST
+  // ==========================================
+
+  function renderTasks() {
+    questionsContainer.innerHTML = '';
+
+    prepQuestions.forEach((question, index) => {
+      const questionLi = document.createElement('li');
+      questionLi.className = 'question';
+      questionLi.id = question.questionId;
+
+      const questionBtn = document.createElement('button');
+      questionBtn.textContent = question.questionId;
+
+      if (question.isSolved) {
+        questionBtn.classList.add('solved');
+      }
+
+      if (index === currQuestionIndex) {
+        questionLi.classList.add('selected');
+      }
+
+      questionBtn.addEventListener('click', () => {
+        changeQuestion(index);
+      });
+
+      questionLi.appendChild(questionBtn);
+      questionsContainer.appendChild(questionLi);
+    });
+  }
+
+
+  // ==========================================
+  // 4. RENDER CURRENT QUESTION
+  // ==========================================
+
+  function renderQuestion() {
+    const question = prepQuestions[currQuestionIndex];
+
+    questionTitle.textContent = question.prompt;
+    optionsContainer.innerHTML = '';
+
+    // ------------------------------------------
+    // SINGLE CHOICE
+    // ------------------------------------------
+
+    if (question.type === 'single') {
+
+      question.options.forEach((option, index) => {
         const optionLi = document.createElement('li');
-        optionLi.classList = 'option';
-        const buttonLi = document.createElement('button');
-        buttonLi.id = `option-${i+1}`;
-        buttonLi.textContent = option;
+        optionLi.className = 'option';
 
-        optionLi.appendChild(buttonLi);
+        const optionBtn = document.createElement('button');
+        optionBtn.id = `option-${index + 1}`;
+        optionBtn.textContent = option;
+
+        // Restore previous attempts
+        if (question.attemptedOptions.includes(index)) {
+          if (index === question.correctAns) {
+            optionBtn.classList.add('correct');
+          } else {
+            optionBtn.classList.add('incorrect');
+          }
+        }
+
+        optionBtn.disabled = question.isSolved;
+
+        optionBtn.addEventListener('click', () => {
+          checkSingleAnswer(index);
+        });
+
+        optionLi.appendChild(optionBtn);
+        optionsContainer.appendChild(optionLi);
+      });
+    }
+
+
+    // ------------------------------------------
+    // MULTIPLE CHOICE
+    // ------------------------------------------
+
+    else if (question.type === 'multiple') {
+
+      question.options.forEach((option, index) => {
+        const optionLi = document.createElement('li');
+        optionLi.className = 'option';
+
+        const optionBtn = document.createElement('button');
+        optionBtn.id = `option-${index + 1}`;
+        optionBtn.textContent = option;
+
+        // Restore previous selections
+        if (question.selectedOptions.includes(index)) {
+          optionBtn.classList.add('selected');
+        }
+
+        optionBtn.disabled = question.isSolved;
+
+        optionBtn.addEventListener('click', () => {
+          toggleMultipleOption(index);
+        });
+
+        optionLi.appendChild(optionBtn);
         optionsContainer.appendChild(optionLi);
       });
 
-      const options = document.querySelectorAll('.option');
-      options.forEach((option, i) => {
-        const correctAns = prepQuestions[currQuestionIndex].correctAns;
-        option.addEventListener('click', ()=> checkIfCorrect(option, i, correctAns));
-      })
-  }
+      // Check button
+      const checkLi = document.createElement('li');
+      checkLi.className = 'option';
 
-  function checkIfCorrect(option, optionIndex, correctAns){
-    if(optionIndex === correctAns){
-      option.firstElementChild.className = 'correct';
-      prepQuestions[currQuestionIndex].isSolved = true;
-      console.log(prepQuestions[currQuestionIndex]);
-    }else{
-      option.firstElementChild.className = 'incorrect';
+      const checkBtn = document.createElement('button');
+      checkBtn.textContent = 'Check answer';
+      checkBtn.disabled = question.isSolved;
+
+      checkBtn.addEventListener('click', checkMultipleAnswer);
+
+      checkLi.appendChild(checkBtn);
+      optionsContainer.appendChild(checkLi);
+
+      // Feedback
+      if (question.isIncorrect || question.isSolved) {
+        const feedbackLi = document.createElement('li');
+        feedbackLi.className = 'answer-feedback';
+
+        feedbackLi.textContent = question.isSolved
+          ? 'Correct!'
+          : 'Incorrect. Try again!';
+
+        feedbackLi.classList.add(
+          question.isSolved ? 'correct' : 'incorrect'
+        );
+
+        optionsContainer.appendChild(feedbackLi);
+      }
+    }
+
+
+    // ------------------------------------------
+    // CHANGE ORDER
+    // ------------------------------------------
+
+    else if (question.type === 'change order') {
+
+      let draggedOptionIndex = null;
+
+      question.userOrder.forEach((optionIndex, position) => {
+        const optionLi = document.createElement('li');
+        optionLi.className = 'option';
+        optionLi.draggable = !question.isSolved;
+
+        const optionBtn = document.createElement('button');
+        optionBtn.textContent = question.options[optionIndex];
+        optionBtn.disabled = question.isSolved;
+
+        optionLi.appendChild(optionBtn);
+
+        // Drag start
+        optionLi.addEventListener('dragstart', event => {
+          draggedOptionIndex = optionIndex;
+
+          event.dataTransfer.setData(
+            'text/plain',
+            String(optionIndex)
+          );
+
+          event.dataTransfer.effectAllowed = 'move';
+        });
+
+        // Allow dropping
+        optionLi.addEventListener('dragover', event => {
+          event.preventDefault();
+          event.dataTransfer.dropEffect = 'move';
+        });
+
+        // Drop and rearrange
+        optionLi.addEventListener('drop', event => {
+          event.preventDefault();
+
+          if (question.isSolved || draggedOptionIndex === null) {
+            return;
+          }
+
+          const fromIndex = question.userOrder.indexOf(
+            draggedOptionIndex
+          );
+
+          const toIndex = question.userOrder.indexOf(optionIndex);
+
+          if (fromIndex === toIndex) {
+            return;
+          }
+
+          const movedOption = question.userOrder.splice(fromIndex, 1)[0];
+
+          question.userOrder.splice(toIndex, 0, movedOption);
+
+          question.isIncorrect = false;
+
+          saveProgress();
+          renderQuestion();
+        });
+
+        optionLi.addEventListener('dragend', () => {
+          draggedOptionIndex = null;
+        });
+
+        optionsContainer.appendChild(optionLi);
+      });
+
+      // Check button
+      const checkLi = document.createElement('li');
+      checkLi.className = 'option';
+
+      const checkBtn = document.createElement('button');
+      checkBtn.textContent = 'Check order';
+      checkBtn.disabled = question.isSolved;
+
+      checkBtn.addEventListener('click', checkOrderAnswer);
+
+      checkLi.appendChild(checkBtn);
+      optionsContainer.appendChild(checkLi);
+
+      // Feedback
+      if (question.isIncorrect || question.isSolved) {
+        const feedbackLi = document.createElement('li');
+        feedbackLi.className = 'answer-feedback';
+
+        feedbackLi.textContent = question.isSolved
+          ? 'Correct!'
+          : 'Incorrect. Try again!';
+
+        feedbackLi.classList.add(
+          question.isSolved ? 'correct' : 'incorrect'
+        );
+
+        optionsContainer.appendChild(feedbackLi);
+      }
     }
   }
 
-  questions.forEach((question, i) =>{
-    question.addEventListener('click', () => changeQuestion(question, i))
-  })
 
-  const nextBtn = document.querySelector('.next');
-  nextBtn.addEventListener('click', ()=>{
-    changeQuestion(questions[currQuestionIndex+1], currQuestionIndex+1);
-  })
-  const previousBtn = document.querySelector('.previous');
-  previousBtn.addEventListener('click', ()=>{
-    changeQuestion(questions[currQuestionIndex-1], currQuestionIndex-1);
-  })
+  // ==========================================
+  // 5. QUESTION NAVIGATION
+  // ==========================================
+
+  function changeQuestion(index) {
+    if (index < 0 || index >= prepQuestions.length) {
+      return;
+    }
+
+    currQuestionIndex = index;
+
+    renderTasks();
+    renderQuestion();
+  }
+
+
+  // ==========================================
+  // 6. CHECK ANSWERS
+  // ==========================================
+
+  // SINGLE CHOICE
+
+  function checkSingleAnswer(optionIndex) {
+    const question = prepQuestions[currQuestionIndex];
+
+    if (
+      question.isSolved ||
+      question.attemptedOptions.includes(optionIndex)
+    ) {
+      return;
+    }
+
+    question.attemptedOptions.push(optionIndex);
+
+    if (optionIndex === question.correctAns) {
+      question.isSolved = true;
+    }
+
+    saveProgress();
+
+    renderQuestion();
+    renderTasks();
+  }
+
+
+  // MULTIPLE CHOICE
+
+  function toggleMultipleOption(optionIndex) {
+    const question = prepQuestions[currQuestionIndex];
+
+    if (question.isSolved) {
+      return;
+    }
+
+    if (question.selectedOptions.includes(optionIndex)) {
+      question.selectedOptions = question.selectedOptions.filter(
+        index => index !== optionIndex
+      );
+    } else {
+      question.selectedOptions.push(optionIndex);
+    }
+
+    // Reset previous incorrect feedback
+    question.isIncorrect = false;
+
+    saveProgress();
+    renderQuestion();
+  }
+
+  function checkMultipleAnswer() {
+    const question = prepQuestions[currQuestionIndex];
+
+    if (question.isSolved) {
+      return;
+    }
+
+    const userAnswer = [...question.selectedOptions].sort((a, b) => a - b);
+    const correctAnswer = [...question.correctAns].sort((a, b) => a - b);
+
+    const isCorrect =
+      userAnswer.length === correctAnswer.length &&
+      userAnswer.every((answer, index) => answer === correctAnswer[index]);
+
+    if (isCorrect) {
+      question.isSolved = true;
+      question.isIncorrect = false;
+    } else {
+      question.isIncorrect = true;
+    }
+
+    saveProgress();
+
+    renderQuestion();
+    renderTasks();
+  }
+
+
+  // CHANGE ORDER
+
+  function checkOrderAnswer() {
+    const question = prepQuestions[currQuestionIndex];
+
+    if (question.isSolved) {
+      return;
+    }
+
+    const isCorrect =
+      question.userOrder.length === question.correctAns.length &&
+      question.userOrder.every(
+        (optionIndex, index) => optionIndex === question.correctAns[index]
+      );
+
+    if (isCorrect) {
+      question.isSolved = true;
+      question.isIncorrect = false;
+    } else {
+      question.isIncorrect = true;
+    }
+
+    saveProgress();
+
+    renderQuestion();
+    renderTasks();
+  }
+
+
+  // ==========================================
+  // 7. BUTTON EVENTS
+  // ==========================================
+
+  nextBtn.addEventListener('click', () => {
+    changeQuestion(currQuestionIndex + 1);
+  });
+
+  previousBtn.addEventListener('click', () => {
+    changeQuestion(currQuestionIndex - 1);
+  });
+
+
+  // ==========================================
+  // 8. START QUIZ
+  // ==========================================
+
+  renderTasks();
+
+  if (prepQuestions.length > 0) {
+    changeQuestion(0);
+  } else {
+    questionTitle.textContent = 'No questions found.';
+  }
+
+
+  // ==========================================
+  // SCRIPT IF YOU WANNA SEE CORRECT ANSWERS
+  // ==========================================
+
+  // prepQuestions.forEach(question => {
+  //   question.isSolved = true;
+  //
+  //   if (question.type === 'single') {
+  //     question.attemptedOptions = [question.correctAns];
+  //   }
+  //
+  //   if (question.type === 'multiple') {
+  //     question.selectedOptions = [...question.correctAns];
+  //   }
+  //
+  //   if (question.type === 'change order') {
+  //     question.userOrder = [...question.correctAns];
+  //   }
+  // });
+  //
+  // saveProgress();
+  //
+  // renderTasks();
+  // renderQuestion();
+
+
+  // To get everything back use this:
+
+  // prepQuestions.forEach(question => {
+  //   question.isSolved = false;
+  //   question.attemptedOptions = [];
+  //   question.selectedOptions = [];
+  //   question.isIncorrect = false;
+  //
+  //   if (question.type === 'change order') {
+  //     question.userOrder = shuffleArray(
+  //       question.options.map((option, index) => index)
+  //     );
+  //   }
+  // });
+  //
+  // saveProgress();
+  //
+  // renderTasks();
+  // renderQuestion();
+
 </script>
+
+
+
 </html>

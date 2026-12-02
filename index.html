@@ -7,74 +7,178 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Clarity+City:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <title>Quiz Kazakshtan History</title>
+  <style>
+    :root{
+      --bg: #f3f6fb;
+      --card: #ffffff;
+      --ink: #1b2430;
+      --line: #d5dce8;
+      --accent: #2f5bea;
+      --done: #b6f06a;
+    }
+
+    *, *::before, *::after{ box-sizing: border-box; }
+
+    body{
+      margin: 0;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      font-family: 'Noto Sans', 'Inter', system-ui, sans-serif;
+      font-size: 1.25rem;
+      line-height: 1.5;
+      color: var(--ink);
+      background: var(--bg);
+      padding: 32px 20px;
+    }
+    h1{
+      margin: 0 0 28px;
+      text-align: center;
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .topics-nav{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      width: min(900px, 100%);
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+    .topics-nav a{
+      display: block;
+    }
+    .topic-nav{
+      height: 100%;
+      text-align: center;
+      font-weight: 600;
+      background: var(--card);
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      padding: 22px 20px;
+      box-shadow: 0 4px 14px rgba(27, 36, 48, 0.07);
+      transition: all 0.12s ease;
+    }
+    .topic:hover,
+    .topic-nav:hover{
+      cursor: pointer;
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 10px 24px rgba(27, 36, 48, 0.14);
+      border-color: var(--accent);
+    }
+    .completed{
+      background-color: var(--done);
+    }
+    a{
+      text-decoration: none;
+      color: var(--ink);
+      width: 100%;
+      height: 100%;
+    }
+    a:hover{
+      text-decoration: underline;
+    }
+    a:focus-visible{
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 12px;
+    }
+
+    @media (max-width: 600px){
+      body{ font-size: 1.05rem; justify-content: flex-start; padding-top: 48px; }
+      .topics-nav{ grid-template-columns: 1fr; gap: 14px; }
+      .topic-nav{ padding: 18px 16px; }
+    }
+  </style>
 </head>
-<style>
-  body{
-    margin: 0;
-    height: 100dvh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Noto-Sans', sans-serif;
-    flex-direction: column;
-    font-size: 1.5rem;
-  }
-  .topics-nav{
-    display: flex;
-    width: 80dvw;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding: 0;
-  }
-  .topic-nav{
-    border: 2px solid black;
-    border-radius: 5px;
-    padding: 10px 20px;
-    transition: all 0.07s ease;
-  }
-  .topic:hover{
-    cursor: pointer;
-    transform: scale(1.07);
-  }
-  .completed{
-    background-color: greenyellow;
-  }
-  a{
-    text-decoration: none;
-    color: black;
-  }
-  a:hover{
-    text-decoration: underline;
-  }
-</style>
 <body> 
   <h1>History of Kazakshtan prep</h1>
   <ul style="list-style-type: none" class="topics-nav">
-    <a href="questions.html?topic=Topic1"><li class='topic-nav'>Topic 1</li></a>
-    <a href="questions.html?topic=Topic2"><li class='topic-nav'>Topic 2</li></a>
-    <a href="questions.html?topic=Topic3"><li class='topic-nav'>Topic 3</li></a>
+    <li class='topic-nav'><a href="questions.html?topic=Topic1">Topic 1</a></li>
   </ul>
 </body>
 
-<script type='module' defer>
-const res = await fetch('./questions.json');
-const questionBank = await res.json();
+<script type="module" defer>
+  // ==========================================
+  // 1. INITIALIZATION
+  // ==========================================
 
-const topics = Object.values(questionBank.reduce((acc, curr) =>{
-  if(!acc[curr.lessonId]){
-    acc[curr.lessonId] = curr.topic;
+  const res = await fetch('./questions.json');
+  const questionBank = await res.json();
+
+  const ul = document.querySelector('ul');
+
+  // Get unique topics with their actual lesson IDs
+  const topics = Object.values(
+    questionBank.reduce((acc, curr) => {
+      if (!acc[curr.lessonId]) {
+        acc[curr.lessonId] = {
+          lessonId: curr.lessonId,
+          topic: curr.topic
+        };
+      }
+
+      return acc;
+    }, {})
+  );
+
+  // ==========================================
+  // 2. CHECK LESSON COMPLETION
+  // ==========================================
+
+  function isLessonCompleted(lessonId) {
+    const lessonQuestions = questionBank.filter(
+      question => question.lessonId === lessonId
+    );
+
+    const STORAGE_KEY = `quiz-progress-${lessonId}`;
+
+    let savedProgress = {};
+
+    try {
+      savedProgress = JSON.parse(
+        localStorage.getItem(STORAGE_KEY)
+      ) || {};
+    } catch {
+      savedProgress = {};
+    }
+
+    return lessonQuestions.length > 0 && lessonQuestions.every(question => {
+      return savedProgress[question.questionId]?.isSolved === true;
+    });
   }
-  return acc
-}, {})) 
 
-const ul = document.querySelector('ul');
-const htmlForUl = topics.map((topic, i) => {
-  return `
-  <a href="questions.html?topic=${i+1}">
-    <li class='topic-nav'>${topic}</li>
-  </a>
-  `
-}).join('');
-ul.innerHTML = htmlForUl;
+  // ==========================================
+  // 3. RENDER TOPICS
+  // ==========================================
+
+  function renderTopics() {
+    const htmlForUl = topics.map(topic => {
+      const completed = isLessonCompleted(topic.lessonId);
+
+      return `
+        <li class="topic-nav ${completed ? 'completed' : ''}">
+          <a href="questions.html?topic=${topic.lessonId}">
+            ${topic.topic}
+          </a>
+        </li>
+      `;
+    }).join('');
+
+    ul.innerHTML = htmlForUl;
+  }
+
+  // ==========================================
+  // 4. INITIAL RENDER + REVISITING PAGE
+  // ==========================================
+
+  renderTopics();
+
+  window.addEventListener('pageshow', renderTopics);
+
 </script>
+
 </html>

@@ -1225,16 +1225,14 @@
     "prompt": "Which factors accelerated the decline of the Golden Horde? (Select TWO answers.)",
     "questionId": 4,
     "isSolved": false,
-    "type": "multiple",
+    "type": "single",
     "options": [
       "Defeat in the Battle of Kulikovo (1380)",
       "Timur's campaigns against the Golden Horde (1391-1395)",
       "Strategic alliance with Lithuania",
       "Strengthening of Moghulistan"
     ],
-    "correctAns": [
-      0
-    ]
+    "correctAns": 0
   },
   {
     "lessonId": 3,
